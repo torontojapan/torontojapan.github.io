@@ -1,0 +1,9 @@
+title: GO エクササイズ
+description: 猫キャラと一緒に毎日1分から運動を習慣化するiOSアプリ
+theme: jekyll-theme-cayman
+markdown: kramdown
+permalink: pretty
+
+# 公開ページ専用のリポジトリ。アプリ本体のソースは非公開リポジトリで管理する。
+exclude:
+  - README.md
